@@ -1,0 +1,1 @@
+# YoloFan's nixvim config
